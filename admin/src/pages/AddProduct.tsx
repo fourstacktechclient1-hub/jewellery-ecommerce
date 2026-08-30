@@ -2,14 +2,12 @@ import { useState } from 'react';
 import { 
   ArrowLeft, 
   UploadCloud, 
-  Plus, 
   X, 
   Bold, 
   Italic, 
   List, 
   ListOrdered, 
   Heading1, 
-  Heading2, 
   Sparkles,
   Check
 } from 'lucide-react';
@@ -64,7 +62,7 @@ const AddProduct = () => {
   };
 
   const insertFormatting = (prefix: string, suffix: string = '') => {
-    setDescription(prev => prev ? `${prev}\n${prefix} ` : `${prefix} `);
+    setDescription(prev => prev ? `${prev}\n${prefix}${suffix}` : `${prefix}${suffix}`);
   };
 
   return (

@@ -9,7 +9,7 @@ const Wishlist = () => {
 
   const handleMoveToCart = (item: any) => {
     addToCart({
-      id: item.id,
+      productId: item.id,
       name: item.name,
       price: item.discountPrice || item.price,
       image: item.image,

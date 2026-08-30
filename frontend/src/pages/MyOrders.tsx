@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Package, Clock, CheckCircle2, ChevronRight, ShoppingBag, ArrowLeft } from 'lucide-react';
+import { Package, Clock, CheckCircle2, ArrowLeft } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 interface OrderItem {
@@ -42,7 +42,7 @@ const mockCustomerOrders: CustomerOrder[] = [
 
 const MyOrders = () => {
   const { user } = useAuth();
-  const [orders, setOrders] = useState<CustomerOrder[]>(() => {
+  const [orders] = useState<CustomerOrder[]>(() => {
     try {
       const stored = localStorage.getItem('aura_placed_orders');
       if (stored) {

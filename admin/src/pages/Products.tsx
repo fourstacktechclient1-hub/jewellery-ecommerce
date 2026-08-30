@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import { Search, Plus, Filter, Edit2, Trash2, ChevronLeft, ChevronRight, X, RotateCcw } from 'lucide-react';
+import { Search, Plus, Edit2, Trash2, ChevronLeft, ChevronRight, X, RotateCcw } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 interface ProductItem {
