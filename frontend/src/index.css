@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+  
+  --color-maroon-800: #832729;
+  --color-maroon-900: #6E1A24;
+  
+  --color-gold-400: #E6C16E;
+  --color-gold-500: #C08C38;
+  --color-gold-600: #A87627;
+  
+  --color-cream-100: #FBF8F3;
+  --color-cream-200: #FAF6F0;
+  
+  --color-charcoal: #1F1F1F;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream-100);
+  color: var(--color-charcoal);
+  margin: 0;
+  padding: 0;
+}

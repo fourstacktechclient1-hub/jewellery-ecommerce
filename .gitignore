@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+*/node_modules/
+package-lock.json
+*/package-lock.json
+
+# Environment variables
+.env
+.env*
+*.env
+*/.env
+*/.env*
+!.env.example
+
+# Next.js build
+.next/
+*/.next/
+out/
+*/out/
+
+# Vite / React build
+dist/
+*/dist/
+dist-ssr/
+*/dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+.claude/
+.windsurf/
+tsconfig.tsbuildinfo
+*/tsconfig.tsbuildinfo

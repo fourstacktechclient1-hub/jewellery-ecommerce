@@ -1,0 +1,16 @@
+{
+  "name": "jewellery-ecommerce-monorepo",
+  "version": "1.0.0",
+  "description": "Monorepo for Jewellery E-commerce Platform",
+  "scripts": {
+    "dev": "npx concurrently \"npm run dev:frontend\" \"npm run dev:admin\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "npm run build:frontend && npm run build:admin && npm run build:backend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:admin": "cd admin && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "install:all": "npx concurrently \"cd frontend && npm install\" \"cd admin && npm install\" \"cd backend && npm install\""
+  }
+}
